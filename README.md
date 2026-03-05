@@ -17,12 +17,11 @@ Development Environment
 Project Structure
 
 digital_readiness/
-│
-├── frontend/        # Flutter mobile application
-│
-├── backend/         # ASP.NET Core Web API
-│
-└── README.md
+              ├── frontend/        # Flutter mobile application
+              │
+              ├── backend/         # ASP.NET Core Web API
+              │
+              └── README.md
 
 
 Requirements
