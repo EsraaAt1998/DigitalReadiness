@@ -14,15 +14,6 @@ Development Environment
 
 - Visual Studio Code
 
-Project Structure
-
-digital_readiness/
-              ├── frontend/        # Flutter mobile application
-              │
-              ├── backend/         # ASP.NET Core Web API
-              │
-              └── README.md
-
 
 Requirements
 
@@ -64,6 +55,10 @@ flutter pub get
 
 flutter run
 
+4. Generate icon for Android
+
+dart run flutter_launcher_icons
+
 Make sure that:
 
 - An Android emulator is running
@@ -86,7 +81,7 @@ Terminal 2 (Frontend)
 
 cd frontend
 flutter run
-
+ 
 ---
 
 Notes
